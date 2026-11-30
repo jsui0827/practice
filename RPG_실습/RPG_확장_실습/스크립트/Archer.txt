@@ -1,9 +1,9 @@
 ﻿Name = 궁수
-HP = 180
+HP = 100
 ATK = 120
-DEF = 25
-Speed = 10
-AttackRange = 20
+DEF = 15
+Speed = 20
+AttackRange = 10
 Skill = 연속 사격
-SkillDamage = 500
-Cooldown = 1
+SkillDamage = 15
+Cooldown = 10
