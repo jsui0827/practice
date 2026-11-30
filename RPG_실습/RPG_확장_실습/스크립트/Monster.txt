@@ -3,6 +3,11 @@ Slime.ATK = 5
 Slime.DEF = 5
 Slime.Gold = 10
 
+Skeleton.HP = 150
+Skeleton.ATK = 50
+Skeleton.DEF = 40
+Skeleton.Gold = 100
+
 Dragon.HP = 500
 Dragon.ATK = 70
 Dragon.DEF = 60
