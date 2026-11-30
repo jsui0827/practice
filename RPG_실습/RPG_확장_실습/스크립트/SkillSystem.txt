@@ -2,8 +2,8 @@
 // Cooldown은 스킬을 사용한 직후 설정하고 해당 캐릭터의 다음 턴 시작부터 감소한다.
 OnTurnStart(character):
     character.SkillCooldown = Max(0, character.SkillCooldown - 1)
-    character.Mana += //수치 추가
-    character.StealthTurns -= 1
+    character.Mana += Min(20, character.Mana + 3)
+    character.StealthTurns -= Max(0, character.StealthTurns - 1)
 
 
 UseSkill(character, target, enemies):
