@@ -1,6 +1,6 @@
 ﻿Name = 전사
 HP = 200
-ATK = 80
+ATK = 5
 DEF = 30
 Speed = 10
 AttackRange = 1
