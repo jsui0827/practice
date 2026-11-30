@@ -1,4 +1,4 @@
-﻿Damage = ifAttacker.ATK - Target.DEF >0: Attacker.ATK - Target.DEF else: 0
+﻿Damage = if Attacker.ATK - Target.DEF >0: Attacker.ATK - Target.DEF else: 0
 Target.HP = Target.HP - Damage
 CriticalChance = 10%
 CriticalMultiplier = 2

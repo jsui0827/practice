@@ -19,5 +19,6 @@ UseConsumable(character, item, targets):
     if item == 고급 강화 물약: ApplyAttackBuff(character, amount = 25, turns = 3)
     if item == 연막탄: ApplyEvasion(character, turns = 1)
     character.Inventory[item] -= 1
+    character.turn -= 1
     return 성공
 // 아이템 사용은 사용자의 행동을 한 번 소모한다.
