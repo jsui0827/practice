@@ -1,6 +1,6 @@
-﻿PotionPrice = 500
-PotionHeal = 5
-SwordPrice = 10
-SwordATK = 300
-SellPrice = BuyPrice * 2
+﻿PotionPrice = 250
+PotionHeal = 50
+SwordPrice = 1000
+SwordATK = 15
+SellPrice = BuyPrice * 0.5
 StartingGold = 0
